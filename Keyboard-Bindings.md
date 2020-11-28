@@ -1,3 +1,6 @@
+## Global
+TAB : minimize / maximize all programs / show terminal
+
 ## Helms
 w (Arrow up): Burn engine  
 a (Arrow left): steer left  
