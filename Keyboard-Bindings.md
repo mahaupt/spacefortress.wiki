@@ -12,3 +12,10 @@ e: decrease engine power
 ## Map
 +: zoom in  
 -: zoom out  
+
+## Sensors
+Arrow up / down: select
+l: lock selected target
+BACKSPACE: clear lock
+t: set as target for autopilot (not implemented)
+c: comms call (not implemented)
